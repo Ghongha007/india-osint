@@ -2,7 +2,7 @@
 
 Public records, open data and tools for investigating stories in India. Every link was checked on the date shown beside it.
 
-**179 sources. Last full check: 2026-11-16.** 165 loaded for us; 14 could not be reached from our checker and are marked in the table. Many Indian government sites block visitors from outside India or time out under load, so a source marked that way may still work for you.
+**180 sources. Last full check: 2026-12-09.** 166 loaded for us; 14 could not be reached from our checker and are marked in the table. Many Indian government sites block visitors from outside India or time out under load, so a source marked that way may still work for you.
 
 Looking for another country? Pick it on the **[OSINT Globe](https://ghongha007.github.io/osint-globe/)** to find its list, or suggest one.
 
@@ -35,7 +35,7 @@ This list covers records about companies, governments, courts, public spending, 
 - [Disasters, weather and water](#disasters-weather-and-water) (17)
 - [Transport](#transport) (15)
 - [Elections and demographics](#elections-and-demographics) (9)
-- [Open data portals and datasets](#open-data-portals-and-datasets) (14)
+- [Open data portals and datasets](#open-data-portals-and-datasets) (15)
 - [Media, internet and platforms](#media-internet-and-platforms) (16)
 - [Health, education and welfare data](#health-education-and-welfare-data) (11)
 - [Archives and history of pages](#archives-and-history-of-pages) (8)
@@ -221,6 +221,7 @@ This list covers records about companies, governments, courts, public spending, 
 |---|---|---|---|---|
 | [CMIE](https://www.cmie.com/) | Subscribe to databases on company financials (Prowess), household surveys (CPHS), projects (CapEx) and unemployment. *Some headline unemployment figures are free.* | Paid | Centre for Monitoring Indian Economy | 2026-11-16 |
 | [Dataful](https://dataful.in/) | Search cleaned, documented datasets built from Indian government sources across many sectors. *Many datasets free with login; premium ones are paid.* | Partly paid | Factly | 2026-11-16 |
+| [Digital Scholar marketing job-post study](https://digitalscholar.in/blog/digital-marketing-career-in-india/) | Read aggregate role and skill counts from a keyword-selected sample of 358 India-linked postings about emerging marketing jobs, with documented coding methods. *One-time non-random sample with mixed experience levels. It is not a vacancy census, a salary benchmark, or a measure of hiring. Separate dataset reuse terms are unverified.* | Open | Digital Scholar | 2026-12-09 |
 | [eSankhyiki](https://esankhyiki.mospi.gov.in/) | Query and download official macro time series such as CPI, IIP, national accounts and PLFS, with an API. | Open | Ministry of Statistics and Programme Implementation | 2026-11-16 |
 | [ICRISAT District Level Database](http://data.icrisat.org/dld/) | Download district-level crop area, production, irrigation, rainfall and livestock data from 1966 onwards. *Timed out; URL confirmed by web search. Covers 1966 to 2017.* | Free login | ICRISAT | 2026-11-16 (not reachable from our checker) |
 | [India Data Portal](https://indiadataportal.com/) | Explore and chart datasets on agriculture, rural development and financial inclusion, built for journalists. | Open | Indian School of Business (Bharti Institute of Public Policy) | 2026-11-16 |
