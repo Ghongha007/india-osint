@@ -1870,5 +1870,16 @@
   "status": "ok",
   "checked": "2026-11-16",
   "note": "Collection confirmed through the archive.org metadata API."
+ },
+ {
+  "category": "Open data portals and datasets",
+  "name": "Digital Scholar marketing job-post study",
+  "url": "https://digitalscholar.in/blog/digital-marketing-career-in-india/",
+  "what": "Read aggregate role and skill counts from a keyword-selected sample of 358 India-linked postings about emerging marketing jobs, with documented coding methods.",
+  "access": "open",
+  "run_by": "Digital Scholar",
+  "status": "ok",
+  "checked": "2026-12-09",
+  "note": "One-time non-random sample with mixed experience levels. It is not a vacancy census, a salary benchmark, or a measure of hiring. Separate dataset reuse terms are unverified."
  }
 ]
