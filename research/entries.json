@@ -1870,5 +1870,16 @@
   "status": "ok",
   "checked": "2026-11-16",
   "note": "Collection confirmed through the archive.org metadata API."
+ },
+ {
+  "category": "Open data portals and datasets",
+  "name": "CJP Archive",
+  "url": "https://cjparchive.site/data/",
+  "what": "Browse or download (CSV, JSON) 299 case files on alleged corruption, agency action, electoral bonds and CAG audits since 2014, each labelled by strength of evidence and linked to its sources.",
+  "access": "open",
+  "run_by": "CJP Archive (anonymous independent project)",
+  "status": "ok",
+  "checked": "2026-12-23",
+  "note": "Covers one national government by design. Built with AI help and not independently reviewed, so check the linked document."
  }
 ]

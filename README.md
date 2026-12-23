@@ -2,7 +2,7 @@
 
 Public records, open data and tools for investigating stories in India. Every link was checked on the date shown beside it.
 
-**179 sources. Last full check: 2026-11-16.** 165 loaded for us; 14 could not be reached from our checker and are marked in the table. Many Indian government sites block visitors from outside India or time out under load, so a source marked that way may still work for you.
+**180 sources. Last full check: 2026-12-23.** 166 loaded for us; 14 could not be reached from our checker and are marked in the table. Many Indian government sites block visitors from outside India or time out under load, so a source marked that way may still work for you.
 
 Looking for another country? Pick it on the **[OSINT Globe](https://ghongha007.github.io/osint-globe/)** to find its list, or suggest one.
 
@@ -35,7 +35,7 @@ This list covers records about companies, governments, courts, public spending, 
 - [Disasters, weather and water](#disasters-weather-and-water) (17)
 - [Transport](#transport) (15)
 - [Elections and demographics](#elections-and-demographics) (9)
-- [Open data portals and datasets](#open-data-portals-and-datasets) (14)
+- [Open data portals and datasets](#open-data-portals-and-datasets) (15)
 - [Media, internet and platforms](#media-internet-and-platforms) (16)
 - [Health, education and welfare data](#health-education-and-welfare-data) (11)
 - [Archives and history of pages](#archives-and-history-of-pages) (8)
@@ -219,6 +219,7 @@ This list covers records about companies, governments, courts, public spending, 
 
 | Source | What you can find | Access | Run by | Checked |
 |---|---|---|---|---|
+| [CJP Archive](https://cjparchive.site/data/) | Browse or download (CSV, JSON) 299 case files on alleged corruption, agency action, electoral bonds and CAG audits since 2014, each labelled by strength of evidence and linked to its sources. *Covers one national government by design. Built with AI help and not independently reviewed, so check the linked document.* | Open | CJP Archive (anonymous independent project) | 2026-12-23 |
 | [CMIE](https://www.cmie.com/) | Subscribe to databases on company financials (Prowess), household surveys (CPHS), projects (CapEx) and unemployment. *Some headline unemployment figures are free.* | Paid | Centre for Monitoring Indian Economy | 2026-11-16 |
 | [Dataful](https://dataful.in/) | Search cleaned, documented datasets built from Indian government sources across many sectors. *Many datasets free with login; premium ones are paid.* | Partly paid | Factly | 2026-11-16 |
 | [eSankhyiki](https://esankhyiki.mospi.gov.in/) | Query and download official macro time series such as CPI, IIP, national accounts and PLFS, with an API. | Open | Ministry of Statistics and Programme Implementation | 2026-11-16 |
